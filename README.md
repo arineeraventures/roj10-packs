@@ -15,9 +15,10 @@ Installed apps read `https://packs.etudebox.com/v1/index.json` once a day, so:
 | Path | What it is |
 |---|---|
 | `v1/index.json` | Which packs exist, with version, size, checksum and address; retired questions; where reports go |
-| `v1/packs/*.json` | The question packs |
+| `v1/packs/*.r10` | The question packs, compressed and encrypted (AES-256-GCM). Only the app can open them. |
 
-Packs are built and published from the app project (`gk-quiz/app/scripts`), not by hand.
+Packs are locked and published from the app project with `node scripts/publish-pack.mjs <pack.json> --push`,
+never by hand. The key is not in this repository.
 
-Privacy: these are public files. The app only downloads them; nothing about a player is sent here.
+Privacy: the app only downloads these files; nothing about a player is sent here.
 Policy: https://etudebox.com/roj10/privacy.html
