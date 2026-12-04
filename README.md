@@ -2,11 +2,11 @@
 
 Question packs for the Roj10 (रोज10) app, published by Arineera Ventures LLP.
 
-This repository is served at **https://packs.etudebox.com** by GitHub Pages.
-Installed apps read `https://packs.etudebox.com/v1/index.json` once a day, so:
+This repository is served at **https://roj10.etudebox.com** by GitHub Pages.
+Installed apps read `https://roj10.etudebox.com/v1/index.json` once a day, so:
 
 - **Never rename or move `v1/index.json`.** Old copies of the app on players' phones would stop getting questions.
-- **Never remove the `CNAME` file.** It ties the site to packs.etudebox.com.
+- **Never remove the `CNAME` file.** It ties the site to roj10.etudebox.com.
 - A pack file is never edited in place. Publish it with a higher version number, and update its entry in the index.
   The app checks each pack's SHA-256 checksum, so a hand-edited pack without a new checksum is rejected.
 
