@@ -10,24 +10,24 @@
     },
     {
       "name": "roj10-daily-en",
-      "version": 1,
-      "sha256": "b99e89600ccb22aa71636527e346f6f6e72d0171ab8fecee6376a87394dbf7ac",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-daily-en-v1.r10",
-      "size": 3330
+      "version": 2,
+      "sha256": "a4d08439b78fc35c3d32b77bd74c1f2e4568e5c80b356e6ee613f1ab3370306f",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-daily-en-v2.r10",
+      "size": 3366
     },
     {
       "name": "roj10-daily-hi",
-      "version": 1,
-      "sha256": "b0c68277e73c3bf1eb6a2b009dad320b6d55a180e633b1b84612f1fbbfdceb9b",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-daily-hi-v1.r10",
-      "size": 3314
+      "version": 2,
+      "sha256": "1ffa3d51669529dd514c261b5415e45ab32b84e8b012a36217e7384c1d355722",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-daily-hi-v2.r10",
+      "size": 3362
     },
     {
       "name": "roj10-daily-mr",
-      "version": 1,
-      "sha256": "a576563feb9840475f50eef3f37853230df513e063ec84ff73aededf4e74bdde",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-daily-mr-v1.r10",
-      "size": 3342
+      "version": 2,
+      "sha256": "6e02a285092b8123930333f3d9d76f7ea77722b646b449285f0e38ef5b85dc81",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-daily-mr-v2.r10",
+      "size": 3394
     },
     {
       "name": "roj10-gbmains-2024-p1",
@@ -73,10 +73,10 @@
     },
     {
       "name": "roj10-group-b-2024",
-      "version": 2,
-      "sha256": "b9cfd708e7cccda2e591f520d8f62213926a5a71c6e00204d5315500f07dc669",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-group-b-2024-v2.r10",
-      "size": 74966
+      "version": 3,
+      "sha256": "5b72e0bf6cffd71ceb98a52fd639bbfa6c25beaf6b1ed2cf95f938b43e574638",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-group-b-2024-v3.r10",
+      "size": 75282
     },
     {
       "name": "roj10-group-b-2025",
@@ -101,10 +101,10 @@
     },
     {
       "name": "roj10-group-c-2022",
-      "version": 2,
-      "sha256": "4748d36388c28849a3e0ff98a9e0e3e75629d9a43a9b1621ff8a9170914edf81",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-group-c-2022-v2.r10",
-      "size": 79074
+      "version": 3,
+      "sha256": "dcb6201cc603b5076a4372fe6fa0fda72109b7d901ef5a9a0a80455aad34384e",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-group-c-2022-v3.r10",
+      "size": 79378
     },
     {
       "name": "roj10-group-c-2023",
@@ -129,10 +129,10 @@
     },
     {
       "name": "roj10-group-c-2026",
-      "version": 2,
-      "sha256": "a917b2008d393eba47dc637264d3cc9d7c4bd4890904e2754bb9e4ae3f5194c0",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-group-c-2026-v2.r10",
-      "size": 64034
+      "version": 3,
+      "sha256": "ca3eae7c9ffe3110fc7890352bfbbeec85a14efddf51e7cf6b32ef0a62357b86",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-group-c-2026-v3.r10",
+      "size": 64462
     },
     {
       "name": "roj10-original-mh-01",
@@ -185,10 +185,10 @@
     },
     {
       "name": "roj10-police-sangli-2026-a",
-      "version": 2,
-      "sha256": "42ce3f63578085276f41f947684aa3baa79ca9ca9e76e1ad9239452fe994a48f",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-police-sangli-2026-a-v2.r10",
-      "size": 41478
+      "version": 3,
+      "sha256": "7f0306118617d7d159ee9a4b40af86f32911a9cd85ff8068cb0518ff20cad2c1",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-police-sangli-2026-a-v3.r10",
+      "size": 41898
     },
     {
       "name": "roj10-police-thane-2026",
@@ -199,10 +199,10 @@
     },
     {
       "name": "roj10-rajyaseva-2021",
-      "version": 2,
-      "sha256": "d816303bea317772e48ac8d5311b09ab5976afa71485232c07c66428e99c6bdb",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-rajyaseva-2021-v2.r10",
-      "size": 71658
+      "version": 3,
+      "sha256": "7ec8db04112e2d4fe45eaf1dd68eb4037c64731e4ecd1039801b9cef4a85d557",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-rajyaseva-2021-v3.r10",
+      "size": 72286
     },
     {
       "name": "roj10-rajyaseva-2022",
@@ -227,17 +227,17 @@
     },
     {
       "name": "roj10-rajyaseva-2025",
-      "version": 2,
-      "sha256": "68139ea1cf4a06650cf9fbbaf46a4ad25bb7a4860c271da3553cf5a043383f62",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-rajyaseva-2025-v2.r10",
-      "size": 79758
+      "version": 3,
+      "sha256": "964800a3150a45715f88ef08818ec6b8af534f812130eff84ddb21ebeed3e9b5",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-rajyaseva-2025-v3.r10",
+      "size": 80130
     },
     {
       "name": "roj10-rajyaseva-2026",
-      "version": 2,
-      "sha256": "42b4778d525819832d02597f5abb4750f416dc20354f67a96cb3979c4baa3614",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-rajyaseva-2026-v2.r10",
-      "size": 79658
+      "version": 3,
+      "sha256": "5e8bf0f8cc6c7850dc7c24d8f26aba5bd940da9e76609887689befd6d7f90c60",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-rajyaseva-2026-v3.r10",
+      "size": 80002
     },
     {
       "name": "roj10-talathi-2019",
@@ -262,10 +262,10 @@
     },
     {
       "name": "roj10-talathi-2023-pt144",
-      "version": 2,
-      "sha256": "b5cb5580cad711f43114d5f7ca91de869c924248138d5727c9a243d004de640f",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-talathi-2023-pt144-v2.r10",
-      "size": 43906
+      "version": 3,
+      "sha256": "258d7adf7cd5412f1daccb6a8b9955239f11e2cdf80c3b19449fc05e6eff3890",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-talathi-2023-pt144-v3.r10",
+      "size": 44018
     },
     {
       "name": "roj10-talathi-2023-pt146",
