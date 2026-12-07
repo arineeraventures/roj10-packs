@@ -7,6 +7,13 @@
       "sha256": "db12a76ac53fa37fed1361269bef79f22611181566e547841305f2570a748cdc",
       "url": "https://roj10.etudebox.com/palabra/v1/packs/palabra-2027-05-v1.pal",
       "size": 1681
+    },
+    {
+      "name": "palabra-2027-06",
+      "version": 1,
+      "sha256": "fe14edfc41df8b9d2eb15c834ee9203e9c27394196a9c258ef7dfabd3f534985",
+      "url": "https://roj10.etudebox.com/palabra/v1/packs/palabra-2027-06-v1.pal",
+      "size": 1637
     }
   ]
 }
