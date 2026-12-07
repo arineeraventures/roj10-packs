@@ -1,1 +1,12 @@
-{ "version": 1, "packs": [] }
+{
+  "version": 1,
+  "packs": [
+    {
+      "name": "palabra-2027-05",
+      "version": 1,
+      "sha256": "db12a76ac53fa37fed1361269bef79f22611181566e547841305f2570a748cdc",
+      "url": "https://roj10.etudebox.com/palabra/v1/packs/palabra-2027-05-v1.pal",
+      "size": 1681
+    }
+  ]
+}
