@@ -1,0 +1,7 @@
+{
+ "freeDays": 3,
+ "gapMs": 180000,
+ "dailyCap": 3,
+ "holdoutDays": 14,
+ "holdoutShare": 0.1
+}
