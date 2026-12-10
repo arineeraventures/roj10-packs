@@ -3,10 +3,10 @@
   "packs": [
     {
       "name": "roj10-current-2026-q4-01",
-      "version": 2,
-      "sha256": "4cc16c801caa6dba4af64465f08f852fb4ab024d34588027fdb7ff3273be0a26",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-current-2026-q4-01-v2.r10",
-      "size": 42086,
+      "version": 3,
+      "sha256": "e01496d2c814c8b656de82a785601d732a745bcd88c5a94c9bed57904a2b61b2",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-current-2026-q4-01-v3.r10",
+      "size": 44158,
       "prefixes": [
         "ca_2026q4"
       ]
