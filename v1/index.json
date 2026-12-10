@@ -84,10 +84,10 @@
     },
     {
       "name": "roj10-group-b-2022",
-      "version": 2,
-      "sha256": "9b513ef39561af5a2ccf64998bc20e69ca2f8a5f71990189013e4f4e391fec1f",
-      "url": "https://roj10.etudebox.com/v1/packs/roj10-group-b-2022-v2.r10",
-      "size": 73022,
+      "version": 3,
+      "sha256": "6226fd1853412b5bc737fff0d95df47474b756355942b0d95577cc22a607565e",
+      "url": "https://roj10.etudebox.com/v1/packs/roj10-group-b-2022-v3.r10",
+      "size": 73058,
       "prefixes": [
         "mpscb22"
       ]
